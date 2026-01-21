@@ -10,7 +10,7 @@ public interface UserService {
 
     Response getAll();
 
-    Response getByYearAndMonth(Integer year, Integer month);
+    Response getByYearAndMonthByFunction(Integer year, Integer month);
 
     Response getByYearAndMonthByProcedure(Integer year, Integer month);
 }

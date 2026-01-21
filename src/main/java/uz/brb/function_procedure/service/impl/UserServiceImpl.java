@@ -41,8 +41,8 @@ public class UserServiceImpl implements UserService {
     }
 
     @Override
-    public Response getByYearAndMonth(Integer year, Integer month) {
-        List<UserDto> users = customUserRepository.getUsersByYearAndMonth(year, month);
+    public Response getByYearAndMonthByFunction(Integer year, Integer month) {
+        List<UserDto> users = customUserRepository.getUsersByYearAndMonthByFunction(year, month);
         return Response.success(users);
     }
 

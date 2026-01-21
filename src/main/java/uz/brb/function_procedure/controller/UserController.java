@@ -29,13 +29,15 @@ public class UserController {
         return userService.getAll();
     }
 
-    @GetMapping(BaseUrl.GET + "/year-and-month")
-    public Response getByYearAndMonth(@RequestParam("year") Integer year, @RequestParam("month") Integer month) {
-        return userService.getByYearAndMonth(year, month);
+    @GetMapping(BaseUrl.GET + "/year-and-month-by-function")
+    public Response getByYearAndMonth(@RequestParam("year") Integer year,
+                                      @RequestParam("month") Integer month) {
+        return userService.getByYearAndMonthByFunction(year, month);
     }
 
     @GetMapping(BaseUrl.GET + "/year-and-month-by-procedure")
-    public Response getByYearAndMonthByProcedure(@RequestParam("year") Integer year, @RequestParam("month") Integer month) {
+    public Response getByYearAndMonthByProcedure(@RequestParam("year") Integer year,
+                                                 @RequestParam("month") Integer month) {
         return userService.getByYearAndMonthByProcedure(year, month);
     }
 }
