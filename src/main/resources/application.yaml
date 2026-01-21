@@ -1,0 +1,16 @@
+server:
+  port: 1177
+
+spring:
+  application:
+    name: function_procedure
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/project?currentSchema=function_procedure
+    username: postgres
+    password: 2210
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
